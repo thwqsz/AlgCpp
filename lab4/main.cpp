@@ -10,7 +10,6 @@ vector<vector<int>> findZeroSumSubarrays(const vector<int>& arr, int K) {
     int N = arr.size();
     vector<vector<int>> results;
 
-    // защита от дурака
     if (K <= 0 || K > N) return results;
 
     // перебор всех возможных подмассивов
@@ -91,7 +90,6 @@ void runTests() {
 }
 
 int main() {
-    // пример для демонстрации работы
     vector<int> arr = {1, -1, 2, -2, 3, -3};
     int K = 4;
 
